@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+  --forge-orange: #e97316;
+  --forge-orange-light: #fed7aa;
+  --forge-blue: #2563eb;
+  --forge-green: #16a34a;
+  --forge-red: #dc2626;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-forge-orange: var(--forge-orange);
+  --color-forge-orange-light: var(--forge-orange-light);
+  --color-forge-blue: var(--forge-blue);
+  --color-forge-green: var(--forge-green);
+  --color-forge-red: var(--forge-red);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
